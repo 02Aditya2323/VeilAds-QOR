@@ -6,7 +6,7 @@
   <a href="https://veilads-qor.onrender.com">Live app</a> &nbsp;·&nbsp;
   <a href="https://youtu.be/ZFZqwsxOOQQ">Demo video</a> &nbsp;·&nbsp;
   <a href="https://explore.qore.network/address/0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986?network=testnet">Deployed contract</a> &nbsp;·&nbsp;
-  <a href="#deployed-contracts-and-testnet-addresses">Testnet addresses</a> &nbsp;·&nbsp;
+  <a href="#deployed-contracts-and-testnet-addresses">Testnet addresses</a> 
 
 </h3>
 
