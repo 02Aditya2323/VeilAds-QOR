@@ -1,0 +1,44 @@
+# Render Blueprint: New → Blueprint → pick this repo.
+# One Docker web service runs the four VeilAds services + the gateway.
+# Paste the testnet mnemonics from your .env when Render asks (sync: false
+# means they are never stored in the repo).
+services:
+  - type: web
+    name: veilads
+    runtime: docker
+    plan: starter # free also works; without a disk, off-chain state resets on restart
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/relay/v1/health
+    autoDeploy: false
+    disk:
+      name: veilads-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: QORE_CHAIN_ID
+        value: qorechain-diana
+      - key: QORE_REST
+        value: https://api-testnet.qore.host
+      - key: QORE_RPC
+        value: https://rpc-testnet.qore.host
+      - key: QORE_EVM_RPC
+        value: https://evm-testnet.qore.host
+      - key: VEIL_DATA_DIR
+        value: /data
+      - key: ORACLE_BATCH_MS
+        value: "25000"
+      - key: VEIL_MARKET_ADDRESS
+        value: "0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986"
+      - key: ORACLE_MNEMONIC
+        sync: false
+      - key: RELAYER_MNEMONIC
+        sync: false
+      - key: AGENTS_MNEMONIC
+        sync: false
+      - key: ADVERTISERS_MNEMONIC
+        sync: false
+      - key: BOTFARM_MNEMONIC
+        sync: false
+      - key: TREASURY_MNEMONIC
+        sync: false

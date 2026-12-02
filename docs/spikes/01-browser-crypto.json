@@ -1,0 +1,17 @@
+{
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "deriveAccountMs": 81,
+  "deriveSealKeysMs": 37,
+  "address": "qor1ccyc0w6n29xj8zvgvpxzl7xk9vauum0m2cs4vc",
+  "sealMs": 12,
+  "envelopeChars": 3152,
+  "openMs": 8,
+  "openedOk": true,
+  "wrongPurposeRefused": true,
+  "mldsaSignMs": 39,
+  "mldsaSigBytes": 4627,
+  "mldsaVerifies": true,
+  "receiptSignMs": 11,
+  "receiptVerifies": true,
+  "ok": true
+}
