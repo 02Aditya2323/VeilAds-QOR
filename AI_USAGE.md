@@ -2,6 +2,8 @@
 
 VeilAds was built by one person working with an AI coding agent. The human owned the **problem, the idea, the rules and every product decision**. The agent, **Claude Code** (Anthropic, model Claude Opus 5.5, running in VS Code with a terminal), did the **research, design proposals, code, tests, on-chain testing, docs and the demo video**. It used its own testnet wallet the whole way through.
 
+**Live app:** [veilads-qor.onrender.com](https://veilads-qor.onrender.com) · **Demo video:** [youtu.be/u6p8SWO_3SI](https://youtu.be/u6p8SWO_3SI) · **Code:** this repo
+
 This file explains how that worked in practice: what each side did, how the AI's work was checked, where it went wrong, and what we would improve.
 
 > **In the product itself there is no AI.** The auction, the attention scoring and the bot detection are plain, deterministic code. An AI helper for advertisers was built early on and then removed on purpose (see [step 8](#8-design-and-feedback-rounds)).
@@ -133,7 +135,7 @@ The agent wrote [`docs/AUDIT.md`](docs/AUDIT.md), a plain threat model. It cover
 
 - **GitHub Actions** ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs on every push and pull request: typecheck, library tests, web build, the Foundry suite, and a Docker image build.
 - **Docker** image for the whole stack (four services plus a gateway that serves the app), built and checked locally.
-- **Render blueprint** ([`render.yaml`](render.yaml)) for one-click deployment. A fresh server starts with the same campaigns as the testnet run, using a public snapshot in [`deployments/bootstrap/`](deployments/bootstrap/) that holds only ciphertext and public metadata, no keys.
+- **Render blueprint** ([`render.yaml`](render.yaml)) for one-click deployment, now live at [veilads-qor.onrender.com](https://veilads-qor.onrender.com). A fresh server starts with the same campaigns as the testnet run, using a public snapshot in [`deployments/bootstrap/`](deployments/bootstrap/) that holds only ciphertext and public metadata, no keys.
 - All work was committed locally and tested locally, then pushed to GitHub once, at release.
 
 ### 11. The demo video (short version)

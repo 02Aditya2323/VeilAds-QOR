@@ -2,6 +2,14 @@
   <img src="docs/img/banner.png" alt="VeilAds: ads that pay you, interests that stay on your phone" width="100%" />
 </p>
 
+<h3 align="center">
+  <a href="https://veilads-qor.onrender.com">🌐 Live app</a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/u6p8SWO_3SI">▶️ Demo video</a> &nbsp;·&nbsp;
+  <a href="https://explore.qore.network/address/0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986?network=testnet">📜 Deployed contract</a> &nbsp;·&nbsp;
+  <a href="#deployed-contracts-and-testnet-addresses">🔑 Testnet addresses</a> &nbsp;·&nbsp;
+  <a href="AI_USAGE.md">🤖 How AI built it</a>
+</h3>
+
 <p align="center">
   <a href="https://github.com/02Aditya2323/VeilAds-QOR/actions/workflows/ci.yml"><img src="https://github.com/02Aditya2323/VeilAds-QOR/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <img src="https://img.shields.io/badge/QoreChain-qorechain--diana-14b8a6" alt="QoreChain testnet" />
@@ -20,9 +28,7 @@ You scroll a short video feed. Every ad you really watch earns you QOR. Your int
 
 Built for QoreChain **Build Before Q-Day** · track **Encrypted Apps** · live on testnet **`qorechain-diana`** · MIT licence.
 
-| Watch | Answer | See what Veil knows | Cash out |
-|---|---|---|---|
-| ![feed](docs/screens/3-feed.png) | ![question](docs/screens/4-question.png) | ![vault](docs/screens/7-what-veil-knows.png) | ![cash out](docs/screens/9-cashed-out.png) |
+![Watch, answer, stay private, cash out](docs/img/showcase.png)
 
 ---
 
@@ -57,7 +63,11 @@ VeilAds needs post-quantum security in the **base layer**, not bolted on. QoreCh
 
 ### Live
 
-Deploy your own copy in one click (see [Deploy](#deploy) for the details):
+**[veilads-qor.onrender.com](https://veilads-qor.onrender.com)**: open **`/judge`** for the guided path. (Free hosting can take ~30 s to wake up on the first visit.)
+
+**[Watch the demo video](https://youtu.be/u6p8SWO_3SI)** for the full flow: viewer, advertiser, bot farm and settlement.
+
+Or deploy your own copy in one click (see [Deploy](#deploy)):
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/02Aditya2323/VeilAds-QOR)
 
