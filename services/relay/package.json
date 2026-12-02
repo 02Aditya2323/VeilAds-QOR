@@ -1,0 +1,10 @@
+{
+  "name": "@veilads/relay",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": "./src/service.ts" },
+  "scripts": { "start": "tsx src/main.ts" },
+  "dependencies": { "@veilads/core": "*", "@veilads/server": "*" }
+}
