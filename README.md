@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/banner.png" alt="VeilAds: ads that pay you, interests that stay on your phone" width="100%" />
+  <img src="docs/img/banner.png" alt="VeilAds: ads that pay you, privacy that outlives Q-Day" width="100%" />
 </p>
 
 <h3 align="center">
