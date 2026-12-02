@@ -1,0 +1,13 @@
+import { launch } from "./browser.ts";
+const browser = await launch();
+const page = await browser.newPage({ viewport: { width: 420, height: 860 } });
+const logs: string[] = [];
+page.on("pageerror", (e) => logs.push("pageerror " + e.message));
+page.on("console", (m) => logs.push(m.type() + " " + m.text()));
+page.on("requestfailed", (r) => logs.push("reqfail " + r.url() + " " + r.failure()?.errorText));
+await page.goto("http://localhost:5173/app?judge=1");
+await page.getByText("Create my private vault").click();
+await page.waitForTimeout(20000);
+console.log(await page.locator("body").innerText());
+console.log(logs.slice(0, 20).join("\n"));
+await browser.close();

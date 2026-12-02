@@ -1,0 +1,509 @@
+{
+  "txs": [
+    {
+      "label": "treasury: register ML-DSA-87 key",
+      "hash": "B617CE2335F4DF0878BFDACC6099837FAE5301A54ABFAE71D53BCA57CF1088CF",
+      "kind": "native",
+      "at": "2026-12-01T14:39:42.275Z"
+    },
+    {
+      "label": "treasury: fund service accounts (MsgMultiSend)",
+      "hash": "C5DDAEE9AA30444380F191B8E140927B3DB246D27F480AD2B281ADDFB54C20D2",
+      "kind": "native",
+      "at": "2026-12-01T14:39:48.535Z"
+    },
+    {
+      "label": "oracle: register ML-DSA-87 key",
+      "hash": "EEA81F7D7AE11BFA336BA1DBA775B08B8105FEE0422DCA5F58AF39D281C06A15",
+      "kind": "native",
+      "at": "2026-12-01T14:40:12.527Z"
+    },
+    {
+      "label": "oracle: register ML-KEM-1024 key",
+      "hash": "C1BFE7C4D345D022F55B72BCA48506E25B10F80F7E705F996C1484B9C7B175C0",
+      "kind": "native",
+      "at": "2026-12-01T14:40:12.528Z"
+    },
+    {
+      "label": "relayer: register ML-DSA-87 key",
+      "hash": "B7E18EC6F1A04EF624059FF68ED48201FC140436248D2E2DBEAB1D4E2E0FFA34",
+      "kind": "native",
+      "at": "2026-12-01T14:40:15.856Z"
+    },
+    {
+      "label": "advertiser 0: register ML-DSA-87 key",
+      "hash": "41F5D1BA2C5E588DA36E463101D01F34438C6854D72C149E366DEC6E7ED96DEA",
+      "kind": "native",
+      "at": "2026-12-01T14:40:19.216Z"
+    },
+    {
+      "label": "advertiser 1: register ML-DSA-87 key",
+      "hash": "7612E1B54EC10EFFB2B4281DDA7030621C36FFC00774B470D17C2346AA4240A1",
+      "kind": "native",
+      "at": "2026-12-01T14:40:24.019Z"
+    },
+    {
+      "label": "advertiser 2: register ML-DSA-87 key",
+      "hash": "46B968D96E88BCECC9DF1F941DB51766FF3D423AEED35F7EC35BC6013F8143D5",
+      "kind": "native",
+      "at": "2026-12-01T14:40:27.407Z"
+    },
+    {
+      "label": "advertiser 3: register ML-DSA-87 key",
+      "hash": "7DD9FB6A2175AB0E525D56700778F08CCFBBC19F470A1E18CED09C48D679015A",
+      "kind": "native",
+      "at": "2026-12-01T14:40:30.770Z"
+    },
+    {
+      "label": "agent 0: register ML-DSA-87 key",
+      "hash": "4DCA237130CD1575807F6FE0F1E1F5DC175EF561555120B36AFAE3D9B5798457",
+      "kind": "native",
+      "at": "2026-12-01T14:40:37.902Z"
+    },
+    {
+      "label": "agent 0: register ML-KEM-1024 key",
+      "hash": "2EF689F4DA9E796B1E00D64B0DEA8524C12E11631AF3064580A5038335E77E76",
+      "kind": "native",
+      "at": "2026-12-01T14:40:37.903Z"
+    },
+    {
+      "label": "agent 1: register ML-DSA-87 key",
+      "hash": "35CF2CCDE972D89705E7DDB12B8638F3B3482B966925B0FCC61FCB127643F178",
+      "kind": "native",
+      "at": "2026-12-01T14:40:45.225Z"
+    },
+    {
+      "label": "agent 1: register ML-KEM-1024 key",
+      "hash": "70C54ADC33CAB70D39427D87A0D1D7C1B8F1DC9EAB40C6873617CEA4FA004943",
+      "kind": "native",
+      "at": "2026-12-01T14:40:45.226Z"
+    },
+    {
+      "label": "agent 2: register ML-DSA-87 key",
+      "hash": "508F1EBAF15748FB8F936B5F51C4F643C7EC832B393FFDC95250F15748C514D1",
+      "kind": "native",
+      "at": "2026-12-01T14:40:53.970Z"
+    },
+    {
+      "label": "agent 2: register ML-KEM-1024 key",
+      "hash": "751C40A3DB49AC5B21D954F763357191DC562A7F1E2BFD77FBEDDF9252F5D721",
+      "kind": "native",
+      "at": "2026-12-01T14:40:53.971Z"
+    },
+    {
+      "label": "agent 3: register ML-DSA-87 key",
+      "hash": "B890231958CBCC19FAE97CABC3379BC6AA68B97FAC0573639FBA5C0896278230",
+      "kind": "native",
+      "at": "2026-12-01T14:41:02.255Z"
+    },
+    {
+      "label": "agent 3: register ML-KEM-1024 key",
+      "hash": "BB272C2CAFC99649C68801C56CD982B16671AF0A500393D190282339DED49ECE",
+      "kind": "native",
+      "at": "2026-12-01T14:41:02.256Z"
+    },
+    {
+      "label": "agent 4: register ML-DSA-87 key",
+      "hash": "FB2125C9E81CED00CA8A0F2432D3405B463798CD641FBA7FBE014DD02DBD7E12",
+      "kind": "native",
+      "at": "2026-12-01T14:41:11.142Z"
+    },
+    {
+      "label": "agent 4: register ML-KEM-1024 key",
+      "hash": "7FD0E97FD400AEF873172D48AA1A6E6BA45628FC940EF99101BC45834490DA45",
+      "kind": "native",
+      "at": "2026-12-01T14:41:11.164Z"
+    },
+    {
+      "label": "agent 5: register ML-DSA-87 key",
+      "hash": "D1FE529406FBEBD15F0AC0249E2D24B0EC6D0CEC2B750FC32083E62E0EAE62E5",
+      "kind": "native",
+      "at": "2026-12-01T14:41:19.435Z"
+    },
+    {
+      "label": "agent 5: register ML-KEM-1024 key",
+      "hash": "86DEDA4186655E03027942B73E1CE8B2D1F7A7C127E1619D342E404C5F1EE681",
+      "kind": "native",
+      "at": "2026-12-01T14:41:19.436Z"
+    },
+    {
+      "label": "bot-farm operator: register ML-DSA-87 key",
+      "hash": "7B51EF724B6285A5A002B7D487CD0F72B76A34B61B8EEF3D23DA7EDA6A893331",
+      "kind": "native",
+      "at": "2026-12-01T14:41:22.933Z"
+    },
+    {
+      "label": "treasury: open EVM window (600 blocks, 2 txs)",
+      "hash": "CB124597CEBCE5D0B3BCC352A736387305B0B7C74D9129CB65259F00D65B6AEB",
+      "kind": "native",
+      "at": "2026-12-01T14:41:37.666Z"
+    },
+    {
+      "label": "deploy VeilAdsMarket 0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986",
+      "hash": "0x886dbd5b6fa9f29cc9bf9cbee7e4b368e9998e3f852b3cd9189a086b61bb4dfa",
+      "kind": "evm",
+      "at": "2026-12-01T14:41:43.094Z"
+    },
+    {
+      "label": "treasury: close EVM window",
+      "hash": "F5839E80F7262ED477986E50C0B51F0531519BF19216B27169D1C0356FED5002",
+      "kind": "native",
+      "at": "2026-12-01T14:41:48.349Z"
+    },
+    {
+      "label": "relayer: fee grant (creates the account)",
+      "hash": "77FCD288D1F68BB5E1800D124E8D619607A745838603806F2D23A62EABD4FC93",
+      "kind": "native",
+      "at": "2026-12-01T14:42:02.081Z"
+    },
+    {
+      "label": "new viewer: MsgRegisterPQCKeyV2 paid by the grant",
+      "hash": "B80C2EAD41AFC3CD861F72D7FC67F5EC5A1537AC2006E3A003DE16FBA2B65A75",
+      "kind": "native",
+      "at": "2026-12-01T14:42:08.577Z"
+    },
+    {
+      "label": "new viewer: MsgRegisterKEMKey paid by the grant",
+      "hash": "7978EBF38FED1034F2CB26AE0105D40FB579C676E772B3BD7F27D2773B6FDA2D",
+      "kind": "native",
+      "at": "2026-12-01T14:42:08.578Z"
+    },
+    {
+      "label": "relayer: commitBidRoot via MsgCrossVMCall",
+      "hash": "975384DD838AA66E0C00658B553FE74233CE07280FBB9DF2BBFCCA70FF3A70DD",
+      "kind": "native",
+      "at": "2026-12-01T14:42:43.432Z"
+    },
+    {
+      "label": "Stride: open EVM window scoped to the market",
+      "hash": "2871D910600DFA428A9A8F690BB43C74A3E4E502D87396881E87E7F1E29EC6BE",
+      "kind": "native",
+      "at": "2026-12-01T14:43:16.152Z"
+    },
+    {
+      "label": "Stride: createCampaign #1 (0.5 QOR escrow)",
+      "hash": "0xd16a969eaffcf49f8b94f8206cc52f7e34d62898dbf00a0d71c5f109d83866c8",
+      "kind": "evm",
+      "at": "2026-12-01T14:43:16.155Z"
+    },
+    {
+      "label": "PixelForge: open EVM window scoped to the market",
+      "hash": "0458F1B9A8EC0DDC622CD85B0DCCDFF9357EF944F90892F0BE4D413C9AE8ADAB",
+      "kind": "native",
+      "at": "2026-12-01T14:43:25.594Z"
+    },
+    {
+      "label": "PixelForge: createCampaign #2 (0.5 QOR escrow)",
+      "hash": "0x314e11bb8142e919f8bed20892246c1d9b9b5e400b21bfe68d41e59f39745c43",
+      "kind": "evm",
+      "at": "2026-12-01T14:43:25.596Z"
+    },
+    {
+      "label": "BrewLab: open EVM window scoped to the market",
+      "hash": "2300D2A7E9D176E16EC355FF59B5220B2914F73501CE6797754957C8560D94AF",
+      "kind": "native",
+      "at": "2026-12-01T14:43:33.553Z"
+    },
+    {
+      "label": "BrewLab: createCampaign #3 (0.5 QOR escrow)",
+      "hash": "0x626a48774f3c32d967a871cda94b958ffb3b86e05b61a2ad1607de4146431143",
+      "kind": "evm",
+      "at": "2026-12-01T14:43:33.560Z"
+    },
+    {
+      "label": "Nomad: open EVM window scoped to the market",
+      "hash": "7E71B28EAE197E1ECAE3AD0D2B3B0334744F195629FA5FF3DB0D13B7B450535E",
+      "kind": "native",
+      "at": "2026-12-01T14:43:43.012Z"
+    },
+    {
+      "label": "Nomad: createCampaign #4 (0.5 QOR escrow)",
+      "hash": "0xce3e29f096114b3928e96c988bc244232e9a7830229b3532e27f7ff00c54ec9a",
+      "kind": "evm",
+      "at": "2026-12-01T14:43:43.014Z"
+    },
+    {
+      "label": "Pulse Audio: open EVM window scoped to the market",
+      "hash": "13835A538C9C1490AFB3F6764744E1A1486A92810B7F299ACA4A291CD3FCEF0A",
+      "kind": "native",
+      "at": "2026-12-01T14:43:53.065Z"
+    },
+    {
+      "label": "Pulse Audio: createCampaign #5 (0.5 QOR escrow)",
+      "hash": "0x09e3615d9f9c2317d91a273b085eeda65e56390d1746858e6a08560cea4f366a",
+      "kind": "evm",
+      "at": "2026-12-01T14:43:53.067Z"
+    },
+    {
+      "label": "Greenloop: open EVM window scoped to the market",
+      "hash": "8C919FA0AAD36542625C8288A07632043D723B359042010FF0984F4A3AB0C7B0",
+      "kind": "native",
+      "at": "2026-12-01T14:44:01.608Z"
+    },
+    {
+      "label": "Greenloop: createCampaign #6 (0.5 QOR escrow)",
+      "hash": "0x92a5ae60e938e3461ba1f45099b32f386c04fea012a70787b4e6926cf412301a",
+      "kind": "evm",
+      "at": "2026-12-01T14:44:01.619Z"
+    },
+    {
+      "label": "relayer: fee grant for the new viewer",
+      "hash": "713D176DC56A825FF7C368677DB4F19B6E8C26CE5035EE0A4E51A2972F2A75BD",
+      "kind": "native",
+      "at": "2026-12-01T14:44:56.580Z"
+    },
+    {
+      "label": "viewer: register ML-DSA-87 key (classical-only first tx)",
+      "hash": "A398DB024DB92E3BA10FFCEE83239A318CB77709467C043A6B6C1165121F9658",
+      "kind": "native",
+      "at": "2026-12-01T14:45:05.084Z"
+    },
+    {
+      "label": "viewer: register ML-KEM-1024 key (hybrid-signed)",
+      "hash": "20FEFB1F46580B255E62D99B685A7123214C957B27BF32AC1BFCED5AE8B5318D",
+      "kind": "native",
+      "at": "2026-12-01T14:45:05.094Z"
+    },
+    {
+      "label": "agent: commitBidRoot (2 bids)",
+      "hash": "F21BC6B587F25AA0BF29B17F0B7A058F30C0DCB754C5D664866539C5D0A9D3DB",
+      "kind": "native",
+      "at": "2026-12-01T14:45:11.496Z"
+    },
+    {
+      "label": "relayer: settleBatch epoch 1 (MsgCrossVMCall, Oracle ML-DSA-87 sig)",
+      "hash": "700A7C9F528B7C165D88D9E4DFE062AF63A9AA7A4C88347D1F43241C920A4A69",
+      "kind": "native",
+      "at": "2026-12-01T14:45:28.116Z"
+    },
+    {
+      "label": "relayer: fee grant for the new viewer",
+      "hash": "A54DD806443BBB27C934367F6AA93DE32747A9B7FCE4F3515C7C8AF640ACAA81",
+      "kind": "native",
+      "at": "2026-12-01T14:46:21.955Z"
+    },
+    {
+      "label": "viewer: register ML-DSA-87 key (classical-only first tx)",
+      "hash": "A4021E37AAB63326C06DC419ADDB363E139E16BACEDF5E0383C3187DBFC77618",
+      "kind": "native",
+      "at": "2026-12-01T14:46:29.505Z"
+    },
+    {
+      "label": "viewer: register ML-KEM-1024 key (hybrid-signed)",
+      "hash": "88A65F0775F4F8CC97CC78E92C23EB8E8325FE969141281322288A4C6B62AC5F",
+      "kind": "native",
+      "at": "2026-12-01T14:46:29.506Z"
+    },
+    {
+      "label": "agent: commitBidRoot (2 bids)",
+      "hash": "91CCC1A94799ADB569DF47C1BEE1CBF53B36D0A4654352D36B3236D8A7368363",
+      "kind": "native",
+      "at": "2026-12-01T14:46:35.815Z"
+    },
+    {
+      "label": "relayer: settleBatch epoch 2 (MsgCrossVMCall, Oracle ML-DSA-87 sig)",
+      "hash": "A7DDD9E8409FB01AACD667E28A06E24C656D3EC9F372F83C376CFB8D4E42CB7D",
+      "kind": "native",
+      "at": "2026-12-01T14:46:55.529Z"
+    },
+    {
+      "label": "relayer: settleBatch epoch 3 (MsgCrossVMCall, Oracle ML-DSA-87 sig)",
+      "hash": "A07062C7DD2D35A242475CE40D744EA5658C5D388CE275E61840C0FF85D8B1D7",
+      "kind": "native",
+      "at": "2026-12-01T14:46:55.530Z"
+    },
+    {
+      "label": "relayer: claim 1.76 mQOR (viewer ML-DSA-87 sig)",
+      "hash": "61D5FBD40975ABD526B769B509C3A1EE8E8F0AE3D2721E18E1BBDD13D14DE6F0",
+      "kind": "native",
+      "at": "2026-12-01T14:47:34.059Z"
+    },
+    {
+      "label": "bot farm: operator funds 5 accounts (MsgMultiSend)",
+      "hash": "9692ED6E934EAE706BB8B80C85B3A40D6C35F86F694B2AE77A2EDCA274C36F37",
+      "kind": "native",
+      "at": "2026-12-01T14:47:47.141Z"
+    },
+    {
+      "label": "bot farm: operator funds 4 accounts (MsgMultiSend)",
+      "hash": "05A5433761A82FC8865EB65614376BA7ADEA287C5C6B0E955D38416374924846",
+      "kind": "native",
+      "at": "2026-12-01T14:50:09.201Z"
+    },
+    {
+      "label": "bot farm: epoch 6 slashes the bots",
+      "hash": "7877326B49C591D3CC6AAE5967DC1F68F65F7AD569A8FBFC20A71E13D7DAC45B",
+      "kind": "evm",
+      "at": "2026-12-01T14:52:53.038Z"
+    },
+    {
+      "label": "PixelForge: setAgent -> shared managed agent",
+      "hash": "469D0CB34991CAD6E143FD20973DC74F9191CF8261DA0466EE173428DD0E22F9",
+      "kind": "native",
+      "at": "2026-12-01T14:53:38.687Z"
+    },
+    {
+      "label": "BrewLab: setAgent -> shared managed agent",
+      "hash": "E8900663F98DB811FC25AFFDCD80A7D89A77EF329EA4C63D5221604F6D6DEDD4",
+      "kind": "native",
+      "at": "2026-12-01T14:53:42.471Z"
+    },
+    {
+      "label": "Nomad: setAgent -> shared managed agent",
+      "hash": "1567918DC775CDE60F0336A725B60D4FF67AFB7CEFF8A05005B602AC5820698B",
+      "kind": "native",
+      "at": "2026-12-01T14:53:47.569Z"
+    },
+    {
+      "label": "Greenloop: setAgent -> shared managed agent",
+      "hash": "D0198A272B016B8E548D2AF708C3C4AAE785CE6994250B6E3B40453D98987725",
+      "kind": "native",
+      "at": "2026-12-01T14:53:51.634Z"
+    },
+    {
+      "label": "bot farm: operator funds 3 accounts (MsgMultiSend)",
+      "hash": "5BE02839223D3761E39B81CE945C25E1591421292EF3494C6BDA0FDFDE018EE5",
+      "kind": "native",
+      "at": "2026-12-01T14:55:19.412Z"
+    },
+    {
+      "label": "bot farm: epoch 8 slashes the bots",
+      "hash": "7DB4115F69B9FCF654E1DB6C92A141FCE2B0212A39FCA36A720891E75C4CA5C3",
+      "kind": "evm",
+      "at": "2026-12-01T14:56:05.709Z"
+    },
+    {
+      "label": "owner: setAnchor(on)",
+      "hash": "F904A03BC1925594BCB7D963CAD47C3416B56091093AEF46968A3CA3D7E77C0E",
+      "kind": "native",
+      "at": "2026-12-01T15:06:03.984Z"
+    },
+    {
+      "label": "advertiser 4: open EVM window scoped to the market (4 calls)",
+      "hash": "29C8AF8C72A986D80A10A769C32C8FE974BC2DD92025CB51E64B42CADEB8FA2F",
+      "kind": "native",
+      "at": "2026-12-02T13:24:22.937Z"
+    },
+    {
+      "label": "Velocity: createCampaign #8 (0.12 QOR escrow)",
+      "hash": "0x3d0aa0d74d2aa52a44a39b25bbef7c4a0c590729b5d1d74e5cd76228da9d9bf0",
+      "kind": "evm",
+      "at": "2026-12-02T13:24:22.942Z"
+    },
+    {
+      "label": "Forge Gym: createCampaign #9 (0.12 QOR escrow)",
+      "hash": "0xdb2b0c4d9c9181a08e97888091759ae99416e2a5ba8aad34c9926e74291e5a72",
+      "kind": "evm",
+      "at": "2026-12-02T13:24:23.928Z"
+    },
+    {
+      "label": "Skyline Air: createCampaign #10 (0.12 QOR escrow)",
+      "hash": "0xfe544b152c32cdaaf881f30ab1915bec356c6fffb6e5fb8b23e35ef51ec88c12",
+      "kind": "evm",
+      "at": "2026-12-02T13:24:24.299Z"
+    },
+    {
+      "label": "Courtside: createCampaign #11 (0.12 QOR escrow)",
+      "hash": "0x112dda879fd15c57919504a3dfbe525fde2dd12b3b3ac5c9484d3fdac76c0092",
+      "kind": "evm",
+      "at": "2026-12-02T13:24:24.784Z"
+    },
+    {
+      "label": "owner: setAnchor(off)",
+      "hash": "BB79FD4072744221919BC2BCF7B7D405C831666402BF733DA51E3B5605282172",
+      "kind": "native",
+      "at": "2026-12-02T13:25:03.675Z"
+    },
+    {
+      "label": "relayer: fee grant for the new viewer",
+      "hash": "8421DDC36ABDD2EC8DE476A19CD3E7FB1CFF4719FE439A99F202E65CC895CE0E",
+      "kind": "native",
+      "at": "2026-12-02T20:18:27.699Z"
+    },
+    {
+      "label": "viewer: register ML-DSA-87 key (classical-only first tx)",
+      "hash": "FE4D072645BE3BC2017281297C56FDEB6E3E5A8164C8FCD6027BAF3959677ED4",
+      "kind": "native",
+      "at": "2026-12-02T20:18:36.551Z"
+    },
+    {
+      "label": "viewer: register ML-KEM-1024 key (hybrid-signed)",
+      "hash": "4A6A47F4521A3F48C62EBDBEBDAB747E889C8625725D2F8E879D68F48318A03D",
+      "kind": "native",
+      "at": "2026-12-02T20:18:36.552Z"
+    },
+    {
+      "label": "relayer: settleBatch epoch 41 (MsgCrossVMCall, Oracle ML-DSA-87 sig)",
+      "hash": "8743021F528AD7AAE9909E7A44EAF2F389BF6DC43E6952C14CC28D09D60FCE5E",
+      "kind": "native",
+      "at": "2026-12-02T20:19:10.427Z"
+    },
+    {
+      "label": "relayer: claim 6.08 mQOR (viewer ML-DSA-87 sig)",
+      "hash": "CE8F2848B2D5B25D0B28C5073F7831347CC87C9400C3A6F3F3613DCD9B64C4E8",
+      "kind": "native",
+      "at": "2026-12-02T20:20:00.173Z"
+    }
+  ],
+  "network": "qorechain-diana",
+  "evmChainId": 9800,
+  "accounts": {
+    "treasury": "0x3C03375E185150Bb5C86daea0bCFd4DB4F0B1689",
+    "oracle": "0x9EB3B2A16c63B4df50ea7D5cF9B42DD8E5cD8CC6",
+    "relayer": "0x8Fe5866D537C52231E78f1cbbeA04a91a25A4211",
+    "advertisers": [
+      "0xEce107881877B44737d128D29259D3F9F28a20a7",
+      "0x1D520EAff5Be5EcaFB43B71b8D5422b771053168",
+      "0x1Df2fE900Ff65B8CF58dB5caE91565FbBD4F40B3",
+      "0x8522f4dF71EA33333D8756f97fc0f01Bc5784E24"
+    ],
+    "agents": [
+      "0x0d3799ae3326A6352fFb467270e22f512Ca3e6E1",
+      "0x1b025F8412Dd9CF70b545b76236fecd333392840",
+      "0x1caf5aC277830E1432E620baec2d384351646Bd9",
+      "0x1a0Ff5C49e0c88cF7C1BB1a53E570586eFAB86d3",
+      "0x2a635B116a977DFA50DA99D23632668306024215",
+      "0x8B242Fd1A96A4A2C0E17680b137d22B090607Fc8"
+    ],
+    "botfarmOperator": "0x8D610aC51bDDA5c5960be7b0CB424c2e8f556123"
+  },
+  "VeilAdsMarket": "0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986",
+  "deployTx": "0x886dbd5b6fa9f29cc9bf9cbee7e4b368e9998e3f852b3cd9189a086b61bb4dfa",
+  "deployBlock": 11092799,
+  "params": {
+    "holdingPeriod": "45",
+    "bondReleaseDelay": "900",
+    "bondTarget": "2000000000000000",
+    "bondShareBps": 5000,
+    "viewerDailyCap": "300000000000000000",
+    "maxPricePerView": "20000000000000000",
+    "maxFeeBps": 3500,
+    "challengeBond": "50000000000000000"
+  },
+  "owner": "0x3C03375E185150Bb5C86daea0bCFd4DB4F0B1689",
+  "oracle": "0x9EB3B2A16c63B4df50ea7D5cF9B42DD8E5cD8CC6",
+  "campaigns": {
+    "stride": 1,
+    "pixelforge": 2,
+    "brewlab": 3,
+    "nomad": 4,
+    "pulse": 5,
+    "greenloop": 6,
+    "velocity": 8,
+    "forge": 9,
+    "skyline": 10,
+    "courtside": 11
+  },
+  "e2e": {
+    "at": "2026-12-02T20:20:01.013Z",
+    "viewer": "0x03E44D2754f9F67589c278f237f7aA88C504c617",
+    "epoch": 41,
+    "txs": {
+      "relayer: fee grant for the new viewer": "8421DDC36ABDD2EC8DE476A19CD3E7FB1CFF4719FE439A99F202E65CC895CE0E",
+      "viewer: register ML-DSA-87 key (classical-only first tx)": "FE4D072645BE3BC2017281297C56FDEB6E3E5A8164C8FCD6027BAF3959677ED4",
+      "viewer: register ML-KEM-1024 key (hybrid-signed)": "4A6A47F4521A3F48C62EBDBEBDAB747E889C8625725D2F8E879D68F48318A03D",
+      "relayer: settleBatch epoch 41 (MsgCrossVMCall, Oracle ML-DSA-87 sig)": "8743021F528AD7AAE9909E7A44EAF2F389BF6DC43E6952C14CC28D09D60FCE5E",
+      "relayer: claim 6.08 mQOR (viewer ML-DSA-87 sig)": "CE8F2848B2D5B25D0B28C5073F7831347CC87C9400C3A6F3F3613DCD9B64C4E8"
+    }
+  }
+}

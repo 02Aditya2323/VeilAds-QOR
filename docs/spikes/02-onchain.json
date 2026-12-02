@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-01T14:42:37.424Z",
+  "spike3": {
+    "ok": true,
+    "windowBefore": {
+      "found": false,
+      "live": false,
+      "remainingTxs": 0,
+      "remainingValueUqor": "0",
+      "remainingBlocks": 0,
+      "allowedTargets": [],
+      "nativeOnly": false
+    },
+    "tx": "975384DD838AA66E0C00658B553FE74233CE07280FBB9DF2BBFCCA70FF3A70DD",
+    "gasUsed": 339586,
+    "msgSenderIsRelayer0x": "0x8Fe5866D537C52231E78f1cbbeA04a91a25A4211"
+  },
+  "spike4": {
+    "ok": true,
+    "viewerBalanceUqor": "0",
+    "grant": "77FCD288D1F68BB5E1800D124E8D619607A745838603806F2D23A62EABD4FC93",
+    "pq": "B80C2EAD41AFC3CD861F72D7FC67F5EC5A1537AC2006E3A003DE16FBA2B65A75",
+    "kem": "7978EBF38FED1034F2CB26AE0105D40FB579C676E772B3BD7F27D2773B6FDA2D"
+  },
+  "spike5": {
+    "encodingMatches": true,
+    "oracleSignature": "accepted",
+    "forgedSignature": "Execution reverted for an unknown reason."
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@veilads/server",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Tiny HTTP + SQLite kit shared by the VeilAds services (no framework).",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@veilads/core": "*"
+  }
+}
