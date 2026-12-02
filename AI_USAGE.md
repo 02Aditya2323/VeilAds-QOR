@@ -2,7 +2,7 @@
 
 VeilAds was built by one person working with an AI coding agent. The human owned the **problem, the idea, the rules and every product decision**. The agent, **Claude Code** (Anthropic, model Claude Opus 5.5, running in VS Code with a terminal), did the **research, design proposals, code, tests, on-chain testing, docs and the demo video**. It used its own testnet wallet the whole way through.
 
-**Live app:** [veilads-qor.onrender.com](https://veilads-qor.onrender.com) · **Demo video:** [youtu.be/u6p8SWO_3SI](https://youtu.be/u6p8SWO_3SI) · **Code:** this repo
+**Live app:** [veilads-qor.onrender.com](https://veilads-qor.onrender.com) · **Demo video:** [youtu.be/ZFZqwsxOOQQ](https://youtu.be/ZFZqwsxOOQQ) · **Code:** this repo
 
 This file explains how that worked in practice: what each side did, how the AI's work was checked, where it went wrong, and what we would improve.
 

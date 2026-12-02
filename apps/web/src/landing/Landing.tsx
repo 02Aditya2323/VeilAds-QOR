@@ -22,7 +22,7 @@ import {
 import { Link } from "react-router-dom";
 import { Logo } from "../components/ui";
 
-const DEMO_VIDEO = "https://youtu.be/u6p8SWO_3SI";
+const DEMO_VIDEO = "https://youtu.be/ZFZqwsxOOQQ";
 const REPO = "https://github.com/02Aditya2323/VeilAds-QOR";
 const MARKET = "0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986";
 const MARKET_URL = `https://explore.qore.network/address/${MARKET}?network=testnet`;

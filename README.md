@@ -3,11 +3,11 @@
 </p>
 
 <h3 align="center">
-  <a href="https://veilads-qor.onrender.com">🌐 Live app</a> &nbsp;·&nbsp;
-  <a href="https://youtu.be/u6p8SWO_3SI">▶️ Demo video</a> &nbsp;·&nbsp;
-  <a href="https://explore.qore.network/address/0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986?network=testnet">📜 Deployed contract</a> &nbsp;·&nbsp;
-  <a href="#deployed-contracts-and-testnet-addresses">🔑 Testnet addresses</a> &nbsp;·&nbsp;
-  <a href="AI_USAGE.md">🤖 How AI built it</a>
+  <a href="https://veilads-qor.onrender.com">Live app</a> &nbsp;·&nbsp;
+  <a href="https://youtu.be/ZFZqwsxOOQQ">Demo video</a> &nbsp;·&nbsp;
+  <a href="https://explore.qore.network/address/0x8b5a2cd38d17b9aeba284ae2b0c704ebfab37986?network=testnet">Deployed contract</a> &nbsp;·&nbsp;
+  <a href="#deployed-contracts-and-testnet-addresses">Testnet addresses</a> &nbsp;·&nbsp;
+  <a href="AI_USAGE.md">How AI built it</a>
 </h3>
 
 <p align="center">
@@ -116,6 +116,12 @@ No app can *prove* a human watched: the device belongs to the user, and a bot wi
 | Viewer's device | Everything about itself; bids sealed to it | Anything about other viewers |
 
 Viewers can check this themselves: **What Veil knows → Prove it** shows what the relay holds (ciphertext sizes), what the chain knows, the profile's only trace (a salted hash kept on the device), and a live log of every request the device made.
+
+## Try it live
+
+**[veilads-qor.onrender.com](https://veilads-qor.onrender.com)**: open **`/judge`** for the guided path. (Free hosting can take ~30 s to wake up on the first visit.)
+
+**[Watch the demo video](https://youtu.be/ZFZqwsxOOQQ)** for the full flow: viewer, advertiser, bot farm and settlement.
 
 ## QoreChain features used
 
@@ -255,6 +261,22 @@ npm run spike           # on-chain spikes → docs/spikes/02-onchain.json
 npm run services &      # then: npm run seed
 npm run anchor -- on    # optional: cross-VM receipt per batch (+≈0.3M gas each)
 ```
+
+## Try it locally
+
+```bash
+npm install                 # Node 22+
+npm run forge-std           # once, for the Foundry tests
+npm run dev                 # 4 services + the web app → http://localhost:5173
+```
+
+The services use the deployed contract and the keys in `.env` (see [Run your own](#run-your-own)). Then:
+
+- **Judge mode, `/judge`:** (1) create a viewer vault in one tap, swipe topics, watch, answer and cash out in under two minutes with no wallet setup; (2) launch a campaign as a pre-funded sample advertiser; (3) start the bot farm and watch it get flagged and slashed.
+- Viewer app `/app` · Campaign Studio `/studio` · landing page `/`.
+- One port, production style: `npm start` builds the app and serves everything on `:8080` (or use the `Dockerfile`).
+
+Measured in a real (headless) Chrome run of the judge path (`scripts/dev/ui-flow.ts`): keys registered on chain **12 s**, first ad **17 s**, answer scored **29 s**, earnings unlocked **90 s**, cashed out with an ML-DSA-87 signature **94 s**.
 
 ## Repository
 
