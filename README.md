@@ -67,10 +67,6 @@ VeilAds needs post-quantum security in the **base layer**, not bolted on. QoreCh
 
 **[Watch the demo video](https://youtu.be/u6p8SWO_3SI)** for the full flow: viewer, advertiser, bot farm and settlement.
 
-Or deploy your own copy in one click (see [Deploy](#deploy)):
-
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/02Aditya2323/VeilAds-QOR)
-
 ### Locally
 
 ```bash
