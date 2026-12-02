@@ -1,0 +1,9 @@
+node_modules
+.env
+.data
+contracts/out
+contracts/cache
+apps/web/dist
+creatives/stock
+.git
+*.log

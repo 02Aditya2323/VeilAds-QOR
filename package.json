@@ -1,0 +1,47 @@
+{
+  "name": "veilads",
+  "version": "2.0.0",
+  "private": true,
+  "description": "VeilAds v2: an ad network that pays you for your attention and never learns who you are. Post-quantum sealed bids (QoreSeal ML-KEM-1024), on-device auctions, ML-DSA-87 settlement on QoreChain.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "services/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "init-env": "tsx scripts/init-env.ts",
+    "setup:chain": "tsx scripts/setup-chain.ts",
+    "deploy": "tsx scripts/deploy.ts",
+    "seed": "tsx scripts/seed.ts",
+    "anchor": "tsx scripts/anchor.ts",
+    "services": "tsx scripts/run-services.ts",
+    "web": "npm run dev -w @veilads/web",
+    "dev": "tsx scripts/run-services.ts --with-web",
+    "e2e": "tsx scripts/e2e.ts",
+    "botfarm": "tsx scripts/botfarm.ts",
+    "test": "npm run test:contracts && npm run test:core",
+    "test:contracts": "cd contracts && forge test",
+    "test:core": "npm test -w @veilads/core",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/web/tsconfig.json --noEmit",
+    "start": "npm run build -w @veilads/web && tsx scripts/run-services.ts --gateway",
+    "gen-abi": "tsx scripts/gen-abi.ts",
+    "creatives": "tsx creatives/generate.ts",
+    "forge-std": "cd contracts && forge install foundry-rs/forge-std --no-git",
+    "spike": "tsx scripts/spike.ts"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@types/node": "^24.0.0",
+    "playwright-core": "^1.65.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

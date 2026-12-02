@@ -1,0 +1,35 @@
+# secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+keys/
+
+# deps & builds
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# foundry
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/31337/
+contracts/lib/
+
+# runtime state
+.data/
+*.sqlite
+*.sqlite-journal
+*.db
+logs/
+*.log
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+creatives/stock/
