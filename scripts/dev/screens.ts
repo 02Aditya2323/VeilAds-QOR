@@ -1,0 +1,30 @@
+// UI screenshots with headless Chromium: npx tsx scripts/dev/screens.ts [baseUrl] [outDir]
+import fs from "node:fs";
+import { launch } from "./browser.ts";
+
+const base = process.argv[2] ?? "http://localhost:4179";
+const out = process.argv[3] ?? "docs/screens";
+fs.mkdirSync(out, { recursive: true });
+const browser = await launch();
+const errors: string[] = [];
+const desk = await browser.newPage({ viewport: { width: 1360, height: 900 } });
+desk.on("pageerror", (e) => errors.push(`desk: ${e.message}`));
+await desk.goto(base + "/");
+await desk.waitForTimeout(1500);
+await desk.screenshot({ path: `${out}/landing.png` });
+await desk.goto(base + "/studio");
+await desk.waitForTimeout(1500);
+await desk.screenshot({ path: `${out}/studio.png` });
+await desk.goto(base + "/judge");
+await desk.waitForTimeout(1000);
+await desk.screenshot({ path: `${out}/judge.png` });
+const phone = await browser.newPage({ viewport: { width: 400, height: 860 }, deviceScaleFactor: 2 });
+phone.on("pageerror", (e) => errors.push(`phone: ${e.message}`));
+await phone.goto(base + "/app?judge=1");
+await phone.waitForTimeout(1500);
+await phone.screenshot({ path: `${out}/welcome.png` });
+await phone.getByText("Create my private vault").click();
+await phone.waitForTimeout(1200);
+await phone.screenshot({ path: `${out}/swipe.png` });
+console.log(JSON.stringify({ errors }, null, 2));
+await browser.close();
