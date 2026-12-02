@@ -59,30 +59,6 @@ VeilAds needs post-quantum security in the **base layer**, not bolted on. QoreCh
 | Advertisers funding escrow safely from the browser | **Scoped EVM windows**: one allowed target, exact value cap, closed after use |
 | New users with 0 QOR | **Fee grants** that can pay *only* for key registration |
 
-## Try it
-
-### Live
-
-**[veilads-qor.onrender.com](https://veilads-qor.onrender.com)**: open **`/judge`** for the guided path. (Free hosting can take ~30 s to wake up on the first visit.)
-
-**[Watch the demo video](https://youtu.be/u6p8SWO_3SI)** for the full flow: viewer, advertiser, bot farm and settlement.
-
-### Locally
-
-```bash
-npm install                 # Node 22+
-npm run forge-std           # once, for the Foundry tests
-npm run dev                 # 4 services + the web app → http://localhost:5173
-```
-
-The services use the deployed contract and the keys in `.env` (see [Run your own](#run-your-own)). Then:
-
-- **Judge mode, `/judge`:** (1) create a viewer vault in one tap, swipe topics, watch, answer and cash out in under two minutes with no wallet setup; (2) launch a campaign as a pre-funded sample advertiser; (3) start the bot farm and watch it get flagged and slashed.
-- Viewer app `/app` · Campaign Studio `/studio` · landing page `/`.
-- One port, production style: `npm start` builds the app and serves everything on `:8080` (or use the `Dockerfile`).
-
-Measured in a real (headless) Chrome run of the judge path (`scripts/dev/ui-flow.ts`): keys registered on chain **12 s**, first ad **17 s**, answer scored **29 s**, earnings unlocked **90 s**, cashed out with an ML-DSA-87 signature **94 s**.
-
 ## How it works
 
 ![VeilAds architecture](docs/img/architecture.png)
