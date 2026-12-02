@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
+
+  --color-ink-950: #07060d;
+  --color-ink-900: #0d0b17;
+  --color-ink-850: #13101f;
+  --color-ink-800: #1a1628;
+  --color-ink-700: #262137;
+  --color-ink-600: #383150;
+  --color-ink-400: #8a83a3;
+  --color-ink-300: #b4aecb;
+  --color-ink-200: #d8d4e6;
+
+  --color-veil-500: #8b5cf6;
+  --color-veil-400: #a78bfa;
+  --color-veil-300: #c4b5fd;
+  --color-cyan-glow: #22d3ee;
+  --color-mint: #34d399;
+  --color-gold: #fbbf24;
+  --color-rose: #fb7185;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.4s linear infinite;
+  --animate-pulse-ring: pulse-ring 1.8s ease-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) }
+  50% { transform: translateY(-8px) }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0 }
+  100% { background-position: 200% 0 }
+}
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.7 }
+  100% { transform: scale(1.6); opacity: 0 }
+}
+
+:root {
+  color-scheme: dark;
+  --veil-grad: linear-gradient(135deg, #8b5cf6 0%, #6366f1 45%, #22d3ee 100%);
+  --earn-grad: linear-gradient(135deg, #fbbf24 0%, #34d399 100%);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  @apply bg-ink-950 text-ink-200 antialiased;
+  font-feature-settings: "cv11", "ss01";
+  -webkit-tap-highlight-color: transparent;
+}
+
+.text-veil {
+  background: var(--veil-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.text-earn {
+  background: var(--earn-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.bg-veil {
+  background: var(--veil-grad);
+}
+.bg-earn {
+  background: var(--earn-grad);
+}
+.glass {
+  background: rgba(19, 16, 31, 0.62);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.glass-light {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+@utility card {
+  @apply rounded-3xl border border-white/[0.07] bg-ink-850;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 font-semibold transition active:scale-[0.97] disabled:opacity-50 disabled:active:scale-100;
+}
+@utility btn-primary {
+  @apply btn text-white shadow-lg shadow-violet-900/40;
+  background: var(--veil-grad);
+}
+@utility btn-ghost {
+  @apply btn border border-white/10 bg-white/5 text-ink-200 hover:bg-white/10;
+}
+@utility chip {
+  @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold;
+}
+.mono {
+  font-family: var(--font-mono);
+}
+.shimmer {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.04) 25%, rgba(255, 255, 255, 0.12) 50%, rgba(255, 255, 255, 0.04) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+/* Reels: one full-height item per snap point */
+.reels {
+  height: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+.reels::-webkit-scrollbar {
+  display: none;
+}
+.reel {
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  position: relative;
+}
+
+/* Phone frame on wide screens */
+.phone {
+  width: min(430px, 100vw);
+  height: min(900px, 100dvh);
+}
+@media (min-width: 900px) {
+  .phone {
+    height: min(880px, calc(100dvh - 48px));
+    border-radius: 44px;
+    box-shadow:
+      0 0 0 10px #16131f,
+      0 0 0 11px rgba(255, 255, 255, 0.08),
+      0 40px 120px -20px rgba(124, 58, 237, 0.35);
+    overflow: hidden;
+  }
+}
+
+input[type="range"].slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.1);
+}
+input[type="range"].slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 99px;
+  background: white;
+  box-shadow: 0 2px 10px rgba(139, 92, 246, 0.6);
+}
